@@ -1,1 +1,0 @@
-# FreeCodeCamp-periodic_table-Heang
